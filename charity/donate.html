@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeHands Foundation | Charity Layout</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      .donation-section {
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        max-width: 900px;
+        margin: 60px auto;
+        padding: 0 20px;
+        color: #000;
+      }
+
+      .donation-header h1 {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 15px;
+      }
+
+      .donation-header p {
+        color: #555;
+        line-height: 1.5;
+        font-size: 15px;
+        margin-bottom: 40px;
+      }
+
+      .donation-form h3 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 20px;
+        margin-top: 30px;
+      }
+
+      /* Input Fields */
+      .input-field,
+      .select-field {
+        width: 100%;
+        max-width: 500px;
+        padding: 12px 15px;
+        margin-bottom: 15px;
+        border: 1px solid #dcdde1;
+        border-radius: 8px;
+        font-size: 14px;
+        display: block;
+        background-color: #fff;
+        box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+
+      .input-field::placeholder {
+        color: #95a5a6;
+      }
+
+      /* Amount Buttons */
+      .amount-buttons {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+      }
+
+      .amount-btn {
+        padding: 10px 25px;
+        border: 1px solid #dcdde1;
+        background: #f1f2f6;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        color: #2f3640;
+        transition: all 0.2s ease;
+      }
+
+      .amount-btn:hover {
+        background: #e1e2e6;
+      }
+
+      /* Cause Select Styling */
+      .select-field {
+        appearance: none;
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 15px center;
+        background-size: 15px;
+        max-width: 300px;
+      }
+
+      /* Footer and Submit Button */
+      .form-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end; /* Matches the right alignment in the image */
+        margin-top: -40px;
+      }
+
+      .submit-btn {
+        background-color: #1e3799;
+        color: white;
+        padding: 14px 40px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .submit-btn:hover {
+        background-color: #0c2461;
+      }
+
+      .security-text {
+        font-size: 13px;
+        color: #7f8c8d;
+        margin-top: 10px;
+      }
+
+      /* Mobile adjustments */
+      @media (max-width: 600px) {
+        .form-footer {
+          align-items: center;
+          margin-top: 20px;
+        }
+        .input-field,
+        .select-field {
+          max-width: 100%;
+        }
+      }
+    </style>
+      </head>
+  <body>
+    <header>
+      <div class="logo"><strong>HopeHands</strong> Foundation</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="causes.html">Causes</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="btn-donate-nav">Donate Now</a>
+    </header>
+    <section class="donation-section">
+      <div class="donation-header">
+        <h1>Make a Difference Today</h1>
+        <p>
+          Your generous donation will help us continue our mission to support
+          communities in need. Choose an amount below or enter a custom amount
+          to make a secure donation.
+        </p>
+      </div>
+
+      <form class="donation-form">
+        <div class="form-group">
+          <h3>Donor Information</h3>
+          <input type="text" placeholder="Name" class="input-field" />
+          <input type="email" placeholder="Email" class="input-field" />
+          <input type="text" placeholder="Address" class="input-field" />
+        </div>
+
+        <div class="amount-group">
+          <h3>Select Donation Amount</h3>
+          <div class="amount-buttons">
+            <button type="button" class="amount-btn">₹500</button>
+            <button type="button" class="amount-btn">₹1000</button>
+            <button type="button" class="amount-btn">₹2000</button>
+            <button type="button" class="amount-btn">Custom</button>
+          </div>
+        </div>
+
+        <div class="cause-selection">
+          <select class="select-field">
+            <option value="" disabled selected>Select a Cause</option>
+            <option value="healthcare">Healthcare for Children</option>
+            <option value="education">Education for All</option>
+            <option value="poverty">Poverty Relief</option>
+            <option value="environment">Environmental Sustainability</option>
+          </select>
+        </div>
+
+        <div class="form-footer">
+          <button type="submit" class="submit-btn">Donate Securely</button>
+          <p class="security-text">
+            Your donation is safe with us. We use secure payment processing.
+          </p>
+        </div>
+      </form>
+    </section>
+  </head>
+<footer class="main-footer">
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="social-icons">
+        <span>🌐</span> <span>🐦</span> <span>📸</span> <span>💼</span>
+      </div>
+      <p>&copy; 2024 HopeHands Foundation. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

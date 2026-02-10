@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeHands Foundation | Charity Layout</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      /* --- Global Styles for these sections --- */
+      section {
+        padding: 60px 10%;
+        text-align: center;
+      }
+
+      h2 {
+        font-size: 24px;
+        margin-bottom: 30px;
+      }
+      h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      /* About Section Customization */
+      .story-content,
+      .vision-mission {
+        max-width: 900px;
+        margin: 0 auto 40px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #444;
+      }
+
+      .about-image-container img {
+        width: 100%;
+        max-height: 500px;
+        object-fit: contain;
+        margin-bottom: 40px;
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .footer-nav {
+          flex-direction: column;
+          gap: 10px;
+        }
+        section {
+          padding: 40px 5%;
+        }
+      }
+
+      :root {
+        --text-main: #333;
+        --text-muted: #666;
+        --bg-card: #ffffff;
+        --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      .about-container {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .section-title {
+        font-size: 2rem;
+        margin-bottom: 40px;
+        color: var(--text-main);
+      }
+
+      /* Values Grid Styling */
+      .values-grid {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 80px;
+      }
+
+      .value-card {
+        background: var(--bg-card);
+        padding: 30px 20px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        flex: 1;
+        min-width: 280px;
+        max-width: 350px;
+        text-align: left;
+        border: 1px solid #eee;
+      }
+
+      .value-card .icon {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+      }
+
+      .value-card h3 {
+        margin: 0 0 10px 0;
+        font-size: 1.2rem;
+      }
+
+      .value-card p {
+        font-size: 0.95rem;
+        color: var(--text-muted);
+        line-height: 1.6;
+      }
+
+      /* Team Grid Styling */
+      .team-grid {
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .team-member {
+        flex: 1;
+        min-width: 250px;
+        max-width: 300px;
+      }
+
+      .avatar-wrapper {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto 20px;
+        border-radius: 50%;
+        overflow: hidden;
+        background: #fce4d6; /* Matching the peach tone in the image */
+        display: flex;
+        align-items: flex-end; /* Aligns character bottom to circle */
+        border: 4px solid white;
+        box-shadow: var(--shadow);
+      }
+
+      .avatar-wrapper img {
+        width: 100%;
+        height: auto;
+      }
+
+      .team-member h4 {
+        margin: 10px 0 5px;
+        font-size: 1.1rem;
+      }
+
+      .team-member .role {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo"><strong>HopeHands</strong> Foundation</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="causes.html">Causes</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="btn-donate-nav">Donate Now</a>
+    </header>
+    <section class="about-section">
+      <h2>About Us</h2>
+      <div class="story-content">
+        <h3>Our Story</h3>
+        <p>
+          HopeHands Foundation was established in 2010 by Sarah Johnson and
+          David Lee, two individuals driven by a shared vision of creating a
+          world where every person has access to basic necessities and
+          opportunities for a better life. Their journey began with a small
+          community project, addressing immediate needs such as food and shelter
+          for underprivileged families. Over the years, their dedication and the
+          support of countless volunteers and donors have transformed HopeHands
+          into a leading organization, impacting thousands of lives across
+          various communities.
+        </p>
+      </div>
+      <div class="about-image-container">
+        <img src="images/Depth 6, Frame 6.jpg" alt="Our Story Illustration" />
+      </div>
+      <div class="vision-mission">
+        <h3>Vision & Mission</h3>
+        <p>
+          Our vision is to build a world where every individual has the
+          opportunity to thrive, free from poverty and injustice. We strive to
+          empower communities, ensuring access to essential resources and
+          fostering sustainable development. Our mission is to mobilize
+          resources, engage volunteers, and collaborate with partners to deliver
+          impactful programs that address the root causes of poverty and
+          inequality. We are committed to transparency, accountability, and the
+          ethical use of all resources entrusted to us.
+        </p>
+      </div>
+    </section>
+    <section class="about-container">
+      <h2 class="section-title">Our Values</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="icon">🤝</div>
+          <h3>Compassion</h3>
+          <p>
+            We approach our work with empathy and understanding, recognizing the
+            inherent dignity of every person.
+          </p>
+        </div>
+        <div class="value-card">
+          <div class="icon">👥</div>
+          <h3>Collaboration</h3>
+          <p>
+            We believe in the power of partnerships and collective action to
+            achieve lasting change.
+          </p>
+        </div>
+        <div class="value-card">
+          <div class="icon">🛡️</div>
+          <h3>Integrity</h3>
+          <p>
+            We uphold the highest standards of honesty and ethical conduct in
+            all our endeavors.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="section-title">Our Team</h2>
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="avatar-wrapper">
+            <img src="images/Depth 8, Frame 0.jpg" alt="Sarah Johnson" />
+          </div>
+          <h4>Sarah Johnson</h4>
+          <p class="role">Co-Founder & Executive Director</p>
+        </div>
+        <div class="team-member">
+          <div class="avatar-wrapper">
+            <img src="images/Depth 7, Frame 4.jpg" alt="David Lee" />
+          </div>
+          <h4>David Lee</h4>
+          <p class="role">Co-Founder & Program Director</p>
+        </div>
+        <div class="team-member">
+          <div class="avatar-wrapper">
+            <img src="images/Depth 7, Frame 5.jpg" alt="Emily Carter" />
+          </div>
+          <h4>Emily Carter</h4>
+          <p class="role">Volunteer Coordinator</p>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="social-icons">
+        <span>🌐</span> <span>🐦</span> <span>📸</span> <span>💼</span>
+      </div>
+      <p>&copy; 2024 HopeHands Foundation. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

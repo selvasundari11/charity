@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HopeHands Foundation | Charity Layout</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      .contact-section {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        max-width: 1100px;
+        margin: 60px auto;
+        padding: 0 20px;
+      }
+
+      .section-title-center {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 30px;
+        color: #000;
+      }
+
+      /* Contact Info Grid */
+      .contact-info-grid {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .info-card {
+        border: 1px solid #dcdde1;
+        border-radius: 8px;
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        min-width: 220px;
+        background: #fff;
+      }
+
+      /* Map Styling */
+      .map-container {
+        width: 100%;
+        height: 400px;
+        overflow: hidden;
+        margin-bottom: 40px;
+        border-radius: 4px;
+      }
+
+      .map-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* Support & Trust Branding */
+      .trust-container h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .trust-container p {
+        color: #555;
+        font-size: 15px;
+        margin-bottom: 25px;
+      }
+
+      .trust-badges {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .badge {
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid;
+      }
+
+      /* Colors for Badges to match image */
+      .badge.green {
+        color: #27ae60;
+        border-color: #27ae60;
+        background-color: rgba(39, 174, 96, 0.05);
+      }
+
+      .badge.blue {
+        color: #2980b9;
+        border-color: #2980b9;
+        background-color: rgba(41, 128, 185, 0.05);
+      }
+
+      .badge.red {
+        color: #e74c3c;
+        border-color: #e74c3c;
+        background-color: rgba(231, 76, 60, 0.05);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .contact-info-grid,
+        .trust-badges {
+          flex-direction: column;
+          align-items: center;
+        }
+        .info-card,
+        .badge {
+          width: 100%;
+          max-width: 400px;
+        }
+      }
+    </style>
+      </head>
+  <body>
+    <header>
+      <div class="logo"><strong>HopeHands</strong> Foundation</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="causes.html">Causes</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="btn-donate-nav">Donate Now</a>
+    </header>
+    <section class="contact-section">
+      <h2 class="section-title-center">Get in Touch With Us</h2>
+      <div class="contact-info-grid">
+        <div class="info-card">
+          <span class="icon">✉️</span>
+          <span>support@hopehands.org</span>
+        </div>
+        <div class="info-card">
+          <span class="icon">📞</span>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="info-card">
+          <span class="icon">📍</span>
+          <span>Chennai, India</span>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <img src="images/Depth 5, Frame 3.jpg" alt="Chennai Map" />
+      </div>
+
+      <div class="trust-container">
+        <h3>Support & Trust</h3>
+        <p>
+          We believe in transparency, trust, and people-powered change. Every
+          volunteer helps us move closer to a better future.
+        </p>
+
+        <div class="trust-badges">
+          <div class="badge green">
+            <span class="icon">🛡️</span> Trusted by Volunteers
+          </div>
+          <div class="badge blue">
+            <span class="icon">👥</span> Community Support
+          </div>
+          <div class="badge red">
+            <span class="icon">❤️</span> Making a Difference
+          </div>
+        </div>
+      </div>
+    </section>
+  </head>
+<footer class="main-footer">
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="social-icons">
+        <span>🌐</span> <span>🐦</span> <span>📸</span> <span>💼</span>
+      </div>
+      <p>&copy; 2024 HopeHands Foundation. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
+
